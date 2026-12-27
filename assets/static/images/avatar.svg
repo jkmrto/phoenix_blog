@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Anime-style Juan Carlos at a mountain lake">
+  <style>
+    .blink{transform-box:fill-box;transform-origin:50% 60%;animation:blink 4.2s infinite}
+    .breathe{animation:breathe 3.6s ease-in-out infinite}
+    .cloud{animation:drift 14s ease-in-out infinite alternate}
+    .cloud2{animation:drift 19s ease-in-out infinite alternate-reverse}
+    .glint{animation:glint 2.4s ease-in-out infinite}
+    .g2{animation-delay:.8s}.g3{animation-delay:1.6s}
+    .tuft{transform-origin:160px 84px;animation:sway 3s ease-in-out infinite}
+    .shine{animation:shine 5s ease-in-out infinite}
+    @keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+    @keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+    @keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(22px)}}
+    @keyframes glint{0%,100%{opacity:.15;transform:translateX(0)}50%{opacity:.9;transform:translateX(7px)}}
+    @keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.6deg)}}
+    @keyframes shine{0%,60%,100%{opacity:.25}75%{opacity:.95}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4aa8ee"/><stop offset="1" stop-color="#d3f0ff"/></linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#3fb3b5"/><stop offset="1" stop-color="#14688a"/></linearGradient>
+    <linearGradient id="iris" x2="0" y2="1"><stop stop-color="#2b1509"/><stop offset="1" stop-color="#a5673a"/></linearGradient>
+    <linearGradient id="lens" x2="1" y2="1"><stop stop-color="#26354a"/><stop offset="1" stop-color="#6d8fb0"/></linearGradient>
+    <clipPath id="face"><path d="M104 122Q102 82 160 80Q218 82 216 122L213 168Q208 198 184 216Q160 232 136 216Q112 198 107 168Z"/></clipPath>
+  </defs>
+  <rect width="320" height="320" fill="url(#sky)"/>
+  <g fill="#fff"><path class="cloud" opacity=".9" d="M22 52q4-16 20-13q9-17 27-7q17-4 19 12q12 1 11 11H20q-7 0 2-3z"/><path class="cloud2" opacity=".8" d="M226 36q5-13 18-9q10-12 23-2q15-1 16 12h-58q-5 0 1-1z"/></g>
+  <path fill="#7f9fae" d="M0 128L46 74L76 106L112 62L170 134L212 82L250 52L320 118V200H0Z"/>
+  <path fill="#f2f9fc" d="M112 62L94 84l12-3 7 9 8-10 13 8zM250 52L228 70l14-1 8 10 9-10 12 4z"/>
+  <path fill="#3f7d4f" d="M0 150Q42 112 84 158Q116 170 160 176Q222 164 254 118Q290 104 320 130V206H0Z"/>
+  <path fill="#2c6240" d="M0 184l12-30 11 24 12-32 13 32 11-22 14 34H0zM246 190l12-34 12 26 13-38 13 36 11-24 13 34z"/>
+  <rect y="188" width="320" height="132" fill="url(#lake)"/>
+  <g stroke="#e9ffff" stroke-width="3" stroke-linecap="round"><path class="glint" d="M18 206h34M262 214h38"/><path class="glint g2" d="M40 226h26M240 238h30"/><path class="glint g3" d="M10 246h30M282 256h26"/></g>
+  <g class="breathe" stroke="#2a1a17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#c9c5c2" d="M38 330Q42 272 92 258L136 244H184L228 258Q278 272 282 330Z"/>
+    <path fill="#aaa5a3" stroke="none" d="M42 322q3-34 28-49q-5 24 0 49zM278 322q-3-34-28-49q5 24 0 49z"/>
+    <path fill="#e6ad88" d="M136 204V246Q160 274 184 246V204Z"/>
+    <path fill="#c98966" stroke="none" d="M138 214Q160 238 182 214V228Q160 248 138 228Z"/>
+    <path fill="none" stroke="#8d8886" d="M131 247Q160 284 189 247"/>
+    <path fill="#f0bd98" d="M106 140Q90 134 92 154Q95 176 111 174ZM214 140Q230 134 228 154Q225 176 209 174Z"/>
+    <path fill="#f7cba8" d="M104 122Q102 82 160 80Q218 82 216 122L213 168Q208 198 184 216Q160 232 136 216Q112 198 107 168Z"/>
+    <g clip-path="url(#face)" stroke="none">
+      <path fill="#e2a57f" opacity=".6" d="M100 84H220V120Q190 126 160 118Q130 126 100 120Z"/>
+      <path fill="#7a5545" opacity=".28" d="M100 164Q118 186 138 189Q160 180 182 189Q202 186 220 164V240H100Z"/>
+      <path fill="#f7cba8" d="M144 198Q160 191 176 198Q170 209 160 209Q150 209 144 198Z"/>
+    </g>
+    <g stroke="none" fill="#f08f7c" opacity=".4"><ellipse cx="122" cy="172" rx="9" ry="4"/><ellipse cx="198" cy="172" rx="9" ry="4"/></g>
+    <g fill="none" stroke="#20130f" stroke-width="5"><path d="M117 130Q130 122 146 129M174 129Q190 122 203 130"/></g>
+    <g class="blink">
+      <g stroke="none"><path fill="#fff" d="M117 150Q132 136 147 150Q146 169 132 170Q119 169 117 150ZM173 150Q188 136 203 150Q201 169 188 170Q174 169 173 150Z"/>
+      <ellipse cx="133" cy="156" rx="10" ry="13" fill="url(#iris)"/><ellipse cx="187" cy="156" rx="10" ry="13" fill="url(#iris)"/>
+      <g fill="#120906"><ellipse cx="133" cy="156" rx="4.5" ry="7"/><ellipse cx="187" cy="156" rx="4.5" ry="7"/></g>
+      <g fill="#fff"><circle cx="137" cy="150" r="3.6"/><circle cx="191" cy="150" r="3.6"/><circle cx="129" cy="163" r="1.8"/><circle cx="183" cy="163" r="1.8"/></g></g>
+      <path fill="none" stroke="#20130f" stroke-width="4.5" d="M114 151Q131 134 148 149M172 149Q189 134 206 151"/>
+    </g>
+    <path fill="none" stroke="#b87452" d="M161 166l-4 12 6 1"/>
+    <path fill="none" stroke="#7a3329" d="M146 197Q161 206 175 195"/>
+    <g class="tuft">
+      <path fill="#2b1c18" d="M102 140Q92 104 108 82Q112 58 138 58Q152 42 176 54Q204 54 210 80Q228 104 218 140L211 120L204 106L194 116L184 100L172 114L160 99L148 114L136 100L126 116L116 106L109 122Z"/>
+      <path fill="none" stroke="#6a4a3e" stroke-width="4" d="M120 78Q128 68 141 68M178 65Q192 67 199 77"/>
+    </g>
+    <path fill="url(#lens)" stroke="#111820" d="M107 82Q130 72 154 80Q155 101 134 103Q111 104 107 82ZM213 82Q190 72 166 80Q165 101 186 103Q209 104 213 82Z"/>
+    <path fill="none" stroke="#111820" stroke-width="4" d="M154 83Q160 79 166 83"/>
+    <path class="shine" fill="none" stroke="#fff" stroke-width="4" d="M118 92l10-10M178 92l10-10"/>
+  </g>
+</svg>

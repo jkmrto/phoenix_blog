@@ -22,8 +22,8 @@ defmodule PhoenixBlogWeb.LandingHTML do
           <div class="image-wrap ms-5">
             <div class="d-flex my-4">
               <img
-                src="images/wtf.jpeg"
-                alt="Juan Carlos at a mountain lake"
+                src="/images/avatar.svg"
+                alt="Anime-style drawing of Juan Carlos at a mountain lake"
                 width="160"
                 height="160"
                 style="border-radius: 25%"

@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2022-01-14
+topic: Vim & Git
 linktitle: vim-macros-notes 
 title: Vim macros notes 
 intro: Some useful commands and tips for working with macros in Vim

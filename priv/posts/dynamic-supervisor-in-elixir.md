@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2019-02-03
+topic: Elixir & OTP
 linktitle: dynamic-supervisor
 title: Dynamic Supervisor With Registry
 intro: One of the main features of [Elixir](https://elixir-lang.org/ ) is the ability to guarantee that if a supervised process fails or crashes for any reason, another process with the same functionality will be started as soon as the supervisor notices the problem. This is related to its fault-tolerance capabilities.

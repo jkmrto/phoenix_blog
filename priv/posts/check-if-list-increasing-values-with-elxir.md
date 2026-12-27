@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2019-12-09
+topic: Elixir & OTP
 linktitle: check-a-list-is-increasing-in-elixir
 title:  [TIL] How to check that a list has increasing values in Elixir
 intro: These days I have been solving some of the [Advent of Code](https://adventofcode.com/) problems. They are a really nice way to sharpen your skills in any programming language. Although my preferred language is still Elixir, I am trying to improve my [Go](https://golang.org/) knowledge, so I decided to try solving these problems with it. [Here](https://github.com/jkmrto/advent_of_code_2019) are the solutions I wrote.

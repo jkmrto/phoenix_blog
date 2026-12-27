@@ -10,13 +10,28 @@ defmodule PhoenixBlogWeb.LandingHTML do
       <div class="d-flex flex-column m-auto" style="max-width: 650px;">
         <div class="d-flex flex-wrap">
           <div class="text-wrap">
-            <h1>Hi, I'm Juan Carlos Martinez de la Torre 👋</h1>
+            <h1>Hi, I'm Juan Carlos Martinez de la Torre</h1>
             <p class="landing-role">Senior Backend Engineer · Elixir &amp; Go</p>
             <p>
-              I've spent more than 10 years building backend systems, mostly in Elixir. Today I'm one of the main contributors to the billing area at Remote, where correctness and hard deadlines go hand in hand.
+              I've been building backend systems for more than 10 years, mostly in Elixir. I currently work in the billing area at
+              <.company
+                name="Remote"
+                description="Global HR, payroll and hiring platform"
+                url="https://remote.com/"
+              />, as one of the main contributors in a fintech department where correctness and stability are a must.
             </p>
             <p>
-              I'm especially interested in distributed systems, event-driven architectures and databases, and I enjoy the DevOps side too.
+              Before that, I led the DevOps area and a team of three developers at
+              <.company
+                name="Equalture"
+                description="Game-based assessments for bias-free hiring"
+                url="https://www.equalture.com/"
+              />, and built a routing platform in Go at
+              <.company
+                name="Paack"
+                description="Parcel delivery and logistics for businesses"
+                url="https://paack.co/"
+              />.
             </p>
           </div>
           <div class="image-wrap ms-5">
@@ -31,10 +46,6 @@ defmodule PhoenixBlogWeb.LandingHTML do
             </div>
           </div>
         </div>
-
-        <p>
-          Here I write about things I learn along the way: testing in Elixir, OTP, Docker and Kubernetes.
-        </p>
 
         <div class="landing-actions">
           <.link
@@ -63,17 +74,51 @@ defmodule PhoenixBlogWeb.LandingHTML do
           </a>
         </div>
 
-        <h2 class="landing-latest-title">Latest posts</h2>
-        <ul class="landing-latest">
-          <li :for={post <- @latest_posts}>
-            <.link href={Routes.post_path(PhoenixBlogWeb.Endpoint, :show, post.slug)}>
-              {post.title}
-            </.link>
-            <span class="landing-latest-date">{Timex.format!(post.date, "{Mshort} {YYYY}")}</span>
-          </li>
-        </ul>
+        <h2 class="landing-topics-title">Posts by topic</h2>
+        <p>
+          Notes on things I learn along the way: testing in Elixir, OTP, backend infrastructure, Vim and Git.
+        </p>
+        <details :for={{topic, posts} <- @topics} class="landing-topic">
+          <summary>
+            <i class={["fas", topic_icon(topic), "landing-topic-icon"]} aria-hidden="true"></i>
+            <h3>{topic}</h3>
+            <span class="landing-topic-count">{length(posts)}</span>
+          </summary>
+          <ul>
+            <li :for={post <- posts}>
+              <.link href={Routes.post_path(PhoenixBlogWeb.Endpoint, :show, post.slug)}>
+                {post.title}
+              </.link>
+            </li>
+          </ul>
+        </details>
       </div>
     </div>
     """
   end
+
+  attr :name, :string, required: true
+  attr :description, :string, required: true
+  attr :url, :string, required: true
+
+  defp company(assigns) do
+    ~H"""
+    <span class="company"><span
+      class="company-name"
+      role="button"
+      tabindex="0"
+      aria-describedby={"company-#{@name}"}
+    >{@name}</span><span class="company-tooltip"><span class="company-tooltip-box"><span id={"company-#{@name}"}>{@description}</span><a
+      href={@url}
+      target="_blank"
+      rel="noopener"
+    >Visit {@name}</a></span></span></span>
+    """
+  end
+
+  defp topic_icon("Testing in Elixir"), do: "fa-robot"
+  defp topic_icon("Backend & infrastructure"), do: "fa-server"
+  defp topic_icon("Vim & Git"), do: "fa-code-branch"
+  defp topic_icon("Elixir & OTP"), do: "fa-tint"
+  defp topic_icon(_topic), do: "fa-file-alt"
 end

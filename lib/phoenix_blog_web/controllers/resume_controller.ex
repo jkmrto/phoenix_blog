@@ -8,7 +8,7 @@ defmodule PhoenixBlogWeb.ResumeController do
     |> assign(:title, "Resume")
     |> assign(
       :description,
-      "Resume of #{SEO.author()}, software engineer with more than 10 years of experience, mainly in Elixir and Go."
+      "Resume of #{SEO.author()}, senior backend engineer with more than 10 years of experience, mainly in Elixir and Go."
     )
     |> assign(:json_ld, SEO.person())
     |> render("index.html")

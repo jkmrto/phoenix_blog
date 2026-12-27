@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2019-03-23
+topic: Elixir & OTP
 linktitle: elixir-transient-supervisor
 title: Elixir Transient Supervisor
 intro: A few weeks ago, I was browsing the Elixir forum when I came across the question [Stop supervisor when no children are running anymore](https://elixirforum.com/t/stop-supervisor-when-no-children-are-running-anymore/20641). I tried to figure out a simple approach to get this done, so I checked the documentation of the [Supervisor](  https://hexdocs.pm/elixir/Supervisor.html#summary) module.

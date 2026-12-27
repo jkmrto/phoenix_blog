@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2024-02-01
+topic: Testing in Elixir
 linktitle: testing-tricks-in-elixir-1-mocks
 title: Testing in Elixir - Mocks
 intro: Mocks are an essential part of testing when building systems that need to communicate with external applications. In this post, we discuss the recommended approach for using mocks in Elixir, and which patterns should be avoided.

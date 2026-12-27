@@ -12,7 +12,7 @@ defmodule PhoenixBlogWeb.LandingController do
       "Personal site and blog of #{SEO.author()}, senior backend engineer working with Elixir and Go."
     )
     |> assign(:json_ld, SEO.person())
-    |> assign(:latest_posts, Enum.take(PhoenixBlog.Crawler.list_posts(), 3))
+    |> assign(:topics, PhoenixBlog.Crawler.list_by_topic())
     |> render("index.html")
   end
 end

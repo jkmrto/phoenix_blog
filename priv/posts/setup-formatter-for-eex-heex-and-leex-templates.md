@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2021-12-28
+topic: Elixir & OTP
 title: Set up formatters for eex and heex Elixir templates
 intro: An overview of how to set up formatters for Elixir HTML templates.
 toc: true

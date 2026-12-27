@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2024-04-01
+topic: Testing in Elixir
 linktitle: testing-tricks-in-elixir-3-setup-customization
 title: Testing in Elixir - Setup customization
 intro: A brief discussion of different options for test setup in Elixir and how to customize them using context @tags.

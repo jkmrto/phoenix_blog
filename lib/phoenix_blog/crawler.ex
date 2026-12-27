@@ -12,4 +12,13 @@ defmodule PhoenixBlog.Crawler do
   def list_posts() do
     @posts
   end
+
+  def list_by_topic() do
+    posts_by_topic = Enum.group_by(@posts, & &1.props["topic"])
+
+    @posts
+    |> Enum.map(& &1.props["topic"])
+    |> Enum.uniq()
+    |> Enum.map(&{&1, posts_by_topic[&1]})
+  end
 end

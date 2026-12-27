@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2019-09-11
+topic: Elixir & OTP
 linktitle: erlang-distributed-with-docker-and-libcluster
 title: Distributed Erlang with Docker and libcluster
 weight: 10

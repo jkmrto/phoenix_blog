@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2020-02-20
+topic: Vim & Git
 linktitle: some-thoughts-about-my-first-steps-with-vim
 title: Some thoughts about my first steps with Vim
 intro: One of the unexpected things I found when I started working at Derivco was that almost everyone on my team was using Vim. How could they do that, editing whole projects just using the terminal? It seemed like black magic to me.

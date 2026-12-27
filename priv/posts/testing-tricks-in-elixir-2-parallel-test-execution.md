@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2024-03-01
+topic: Testing in Elixir
 linktitle: testing-tricks-in-elixir-2-parallel-test-execution
 title: Testing in Elixir - Concurrent test execution 
 intro: One goal of a great test suite is to reduce execution time. The less time it requires, the shorter the feedback loop for developers. For this purpose, Elixir provides some approaches for concurrent test execution.

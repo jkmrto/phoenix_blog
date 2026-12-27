@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2019-11-26
+topic: Backend & infrastructure
 linktitle: connect-to-remote-postgresql-without-local-psql
 title:  [TIL] How to connect to a remote PostgreSQL without a local psql
 intro: A simple way to connect to a PostgreSQL database without having to use a local psql client.

@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2024-01-01
+topic: Testing in Elixir
 linktitle: testing-tricks-in-elixir-0-intro
 title: Testing in Elixir - The importance of testing
 intro: An overview of the characteristics of effective tests that help with the maintainability and extensibility of a project in the long term.

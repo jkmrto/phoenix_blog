@@ -1,6 +1,7 @@
 ---
 author: "Juan Carlos Martinez de la Torre"
 date: 2021-06-20
+topic: Backend & infrastructure
 next: /tutorials/github-pages-blog
 prev: /tutorials/automated-deployments
 title: An overview of data sharing in microservices

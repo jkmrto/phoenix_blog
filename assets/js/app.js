@@ -44,4 +44,18 @@ document.querySelectorAll(".post-container pre > code").forEach((code) => {
   wrapper.appendChild(button);
 });
 
+// Keep the company tooltips inside the viewport on narrow screens
+document.querySelectorAll(".company").forEach((company) => {
+  const tooltip = company.querySelector(".company-tooltip");
+  const fit = () => {
+    tooltip.style.setProperty("--tooltip-shift", "0px");
+    const { left, right } = tooltip.getBoundingClientRect();
+    const overflowRight = right - (document.documentElement.clientWidth - 8);
+    const shift = left < 8 ? 8 - left : -Math.max(overflowRight, 0);
+    tooltip.style.setProperty("--tooltip-shift", `${shift}px`);
+  };
+  company.addEventListener("pointerenter", fit);
+  company.addEventListener("focusin", fit);
+});
+
 import "phoenix_html";

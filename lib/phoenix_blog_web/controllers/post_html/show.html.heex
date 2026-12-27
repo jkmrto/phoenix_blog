@@ -1,6 +1,9 @@
 <article>
   <h1>{@post.title}</h1>
-  <p>{Timex.format!(@post.date, "{Mshort} {D} {YYYY}")}</p>
+  <p>
+    {Timex.format!(@post.date, "{Mshort} {D} {YYYY}")} ·
+    <a href="/" rel="author">{PhoenixBlogWeb.SEO.author()}</a>
+  </p>
   {Phoenix.HTML.raw(@post.content)}
   <%= if Map.get(@post.props, "test-series", false) do %>
     <hr />

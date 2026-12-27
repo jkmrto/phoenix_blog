@@ -14,6 +14,10 @@ defmodule PhoenixBlogWeb.Router do
   end
 
   scope "/", PhoenixBlogWeb do
+    get "/sitemap.xml", SitemapController, :index
+  end
+
+  scope "/", PhoenixBlogWeb do
     pipe_through :browser
 
     get "/resume", ResumeController, :index

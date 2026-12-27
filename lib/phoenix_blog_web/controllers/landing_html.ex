@@ -10,7 +10,7 @@ defmodule PhoenixBlogWeb.LandingHTML do
       <div class="d-flex flex-column m-auto" style="max-width: 650px;">
         <div class="d-flex flex-wrap">
           <div class="text-wrap">
-            <h1>Hi, I'm Juan Carlos 👋</h1>
+            <h1>Hi, I'm Juan Carlos Martinez de la Torre 👋</h1>
             <p class="landing-role">Senior Backend Engineer · Elixir &amp; Go</p>
             <p>
               I've spent more than 10 years building backend systems, mostly in Elixir. Today I'm one of the main contributors to the billing area at Remote, where correctness and hard deadlines go hand in hand.

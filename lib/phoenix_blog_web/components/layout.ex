@@ -4,8 +4,11 @@ defmodule PhoenixBlogWeb.Components.Layout do
 
   alias PhoenixBlogWeb.Router.Helpers, as: Routes
 
-  @default_title "jkmrto"
+  alias PhoenixBlogWeb.SEO
 
+  @default_title SEO.author()
+
+  def title(%{page_title: page_title}), do: page_title
   def title(%{title: title}), do: "#{title} - #{@default_title}"
   def title(_assigns), do: @default_title
 
@@ -18,6 +21,12 @@ defmodule PhoenixBlogWeb.Components.Layout do
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{title(assigns)}</title>
+        <meta :if={assigns[:description]} name="description" content={@description} />
+        <meta name="author" content={SEO.author()} />
+        <link rel="canonical" href={SEO.canonical_url(@conn)} />
+        <script :if={assigns[:json_ld]} type="application/ld+json">
+          <%= Phoenix.HTML.raw(Jason.encode!(@json_ld, escape: :html_safe)) %>
+        </script>
         <link rel="stylesheet" href={Routes.static_path(PhoenixBlogWeb.Endpoint, "/css/app.css")} />
         <script
           defer

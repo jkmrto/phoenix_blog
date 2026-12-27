@@ -97,12 +97,18 @@ defmodule PhoenixBlogWeb.Components.ResumeComponents do
         <i class="fa fa-angle-down" aria-hidden="true"></i>
       </div>
 
-      <div id={@id} class="mx-3 collapse">
-        {Phoenix.HTML.raw(Enum.map(@desc_paragraphs, fn p -> "<p> #{p} </p>" end))}
+      <div id={@id} class="more-information-details collapse">
+        {Phoenix.HTML.raw(Enum.map(@desc_paragraphs, &detail_html/1))}
       </div>
     </div>
     """
   end
+
+  defp detail_html("<ul>" <> _ = html), do: html
+  defp detail_html("</ul>" <> _ = html), do: html
+  defp detail_html("<li>" <> _ = html), do: html
+  defp detail_html("</li>" <> _ = html), do: html
+  defp detail_html(text), do: "<p>#{text}</p>"
 
   def skill_image(assigns) do
     ~H"""

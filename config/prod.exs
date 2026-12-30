@@ -20,3 +20,5 @@ config :phoenix_blog, PhoenixBlogWeb.Endpoint,
   http: [ip: {0, 0, 0, 0, 0, 0, 0, 0}]
 
 config :phoenix_blog, PhoenixBlogWeb.Endpoint, server: true
+
+config :tzdata, :autoupdate, :disabled

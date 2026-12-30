@@ -11,7 +11,8 @@ defmodule PhoenixBlogWeb.Components.ResumeComponents do
     "Go" => "go.png",
     "Docker" => "docker.png",
     "Kubernetes" => "kubernetes.png",
-    "RabbitMQ" => "rabbitmq.jpg"
+    "RabbitMQ" => "rabbitmq.jpg",
+    "PostgreSQL" => "postgresql.svg"
   }
 
   @skill_to_link %{
@@ -20,7 +21,8 @@ defmodule PhoenixBlogWeb.Components.ResumeComponents do
     "Go" => "https://golang.org/",
     "Docker" => "https://www.docker.com/",
     "Kubernetes" => "https://kubernetes.io/",
-    "RabbitMQ" => "https://www.rabbitmq.com/"
+    "RabbitMQ" => "https://www.rabbitmq.com/",
+    "PostgreSQL" => "https://www.postgresql.org/"
   }
 
   attr :logo, :string, required: true

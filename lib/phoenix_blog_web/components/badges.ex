@@ -43,7 +43,7 @@ defmodule PhoenixBlogWeb.Components.Badges do
   def javascript(_assigns),
     do:
       badge(%{
-        text: "Javascript",
+        text: "JavaScript",
         link: "https://en.wikipedia.org/wiki/JavaScript",
         color: "#FE8E00"
       })
@@ -61,7 +61,7 @@ defmodule PhoenixBlogWeb.Components.Badges do
     do: badge(%{text: "MongoDB", link: "https://www.mongodb.com/", color: "#00AE46"})
 
   def mysql(_assigns),
-    do: badge(%{text: "Mysql", link: "https://www.mysql.com/", color: "#00AE46"})
+    do: badge(%{text: "MySQL", link: "https://www.mysql.com/", color: "#00AE46"})
 
   def neovim(_assigns),
     do: badge(%{text: "NeoVim", link: "https://neovim.io/", color: "#2CA527"})

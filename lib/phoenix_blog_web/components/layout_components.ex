@@ -12,7 +12,7 @@ defmodule PhoenixBlogWeb.Components.LayoutComponents do
           <a href="https://www.jkmrto.dev">www.jkmrto.dev © {Date.utc_today().year}</a>
         </div>
         <div class="d-flex flex-column">
-          <a href="https://github.com/jkmrto/phoenix_blog" target="_blank">Code at Github</a>
+          <a href="https://github.com/jkmrto/phoenix_blog" target="_blank">Code at GitHub</a>
           <a href="https://elixir-lang.org/" target="_blank">Written with Elixir</a>
           <a href="https://www.phoenixframework.org/" target="_blank">Built with Phoenix</a>
           <a href="https://github.com/leandrocp/mdex" target="_blank">

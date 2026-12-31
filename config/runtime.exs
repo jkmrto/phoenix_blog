@@ -1,6 +1,9 @@
 import Config
 
-config :phoenix_blog, PhoenixBlog.Mailer, api_key: System.get_env("SENDGRID_API_KEY")
+config :phoenix_blog, PhoenixBlog.Mailer,
+  api_key: System.get_env("MAILGUN_API_KEY"),
+  domain: System.get_env("MAILGUN_DOMAIN"),
+  base_url: System.get_env("MAILGUN_BASE_URL")
 
 if config_env() == :prod do
   secret_key_base =

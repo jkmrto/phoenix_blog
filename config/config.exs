@@ -27,7 +27,7 @@ config :logger, :console,
 config :phoenix, :json_library, Jason
 
 # config/config.exs
-config :phoenix_blog, PhoenixBlog.Mailer, adapter: Swoosh.Adapters.Sendgrid
+config :phoenix_blog, PhoenixBlog.Mailer, adapter: Swoosh.Adapters.Mailgun
 
 config :recaptcha, :json_library, Jason
 

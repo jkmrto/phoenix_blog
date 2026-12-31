@@ -11,14 +11,8 @@ defmodule PhoenixBlogWeb.ContactController do
 
   require Logger
 
-  def create(conn = %{params: %{"g-recaptcha-response" => ""}}, _) do
-    conn
-    |> put_flash(:error, "Please complete the captcha.")
-    |> render_index()
-  end
-
-  def create(conn = %{params: params}, _) do
-    with {:ok, _response} <- Recaptcha.verify(params["g-recaptcha-response"]),
+  def create(conn, %{"g-recaptcha-response" => captcha} = params) when captcha != "" do
+    with {:ok, _response} <- Recaptcha.verify(captcha),
          {:ok, _info} <-
            PhoenixBlog.Email.email(
              params["name"],
@@ -34,9 +28,21 @@ defmodule PhoenixBlogWeb.ContactController do
         Logger.error("#{inspect(errors)}")
 
         conn
-        |> put_flash(:error, "Something went wrong")
+        |> put_flash(
+          :error,
+          "Your message could not be sent. Please email me at jkmrto@gmail.com instead."
+        )
         |> render_index()
     end
+  end
+
+  def create(conn, _) do
+    conn
+    |> put_flash(
+      :error,
+      "Please complete the captcha. If it doesn't appear, try disabling your ad blocker or email me at jkmrto@gmail.com."
+    )
+    |> render_index()
   end
 
   defp render_index(conn) do

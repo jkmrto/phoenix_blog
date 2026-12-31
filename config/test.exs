@@ -9,3 +9,5 @@ config :phoenix_blog, PhoenixBlogWeb.Endpoint,
 
 # Print only warnings and errors during test
 config :logger, level: :warning
+
+config :phoenix_blog, PhoenixBlog.Mailer, adapter: Swoosh.Adapters.Test, domain: "example.com"

@@ -43,9 +43,9 @@ defmodule PhoenixBlog.MixProject do
       {:bandit, "~> 1.14"},
       {:mdex, "~> 0.14.6"},
       {:timex, "~> 4.0"},
-      {:recaptcha, "~> 3.0"},
       {:swoosh, "~> 1.29"},
-      {:multipart, "~> 0.4"}
+      {:multipart, "~> 0.4"},
+      {:hackney, "~> 4.0"}
     ]
   end
 

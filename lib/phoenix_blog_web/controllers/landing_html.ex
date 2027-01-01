@@ -62,18 +62,6 @@ defmodule PhoenixBlogWeb.LandingHTML do
           </.link>
         </div>
 
-        <div id="resume-summary-contact">
-          <a href="https://www.github.com/jkmrto" aria-label="GitHub">
-            <i class="fab fa-github resume-icon" aria-hidden="true"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/jkmrto" aria-label="LinkedIn">
-            <i class="fab fa-linkedin resume-icon" aria-hidden="true"></i>
-          </a>
-          <a href="https://twitter.com/jkmrto" aria-label="Twitter">
-            <i class="fab fa-twitter resume-icon" aria-hidden="true"></i>
-          </a>
-        </div>
-
         <h2 class="landing-topics-title">Posts by topic</h2>
         <p>
           Notes on things I learn along the way: testing in Elixir, OTP, backend infrastructure, Vim and Git.
@@ -92,6 +80,18 @@ defmodule PhoenixBlogWeb.LandingHTML do
             </li>
           </ul>
         </details>
+
+        <div id="resume-summary-contact">
+          <a href="https://www.github.com/jkmrto" aria-label="GitHub">
+            <i class="fab fa-github resume-icon" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/jkmrto" aria-label="LinkedIn">
+            <i class="fab fa-linkedin resume-icon" aria-hidden="true"></i>
+          </a>
+          <a href="https://twitter.com/jkmrto" aria-label="Twitter">
+            <i class="fab fa-twitter resume-icon" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </div>
     """

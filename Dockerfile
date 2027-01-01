@@ -37,7 +37,7 @@ COPY . /app/
 COPY --from=frontend /app/priv/static /app/priv/static
 RUN mix do compile + phx.digest + release
 
-FROM alpine:3.22.6 AS app
+FROM alpine:3.25.1 AS app
 RUN apk add --no-cache ncurses-libs openssl libstdc++ libcrypto3
 
 COPY --from=releaser /app/_build/prod/rel/phoenix_blog/ /phoenix_blog

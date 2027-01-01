@@ -19,7 +19,7 @@ COPY config config
 RUN mix do deps.get + deps.compile
 
 
-FROM node:24.11.1-alpine AS frontend
+FROM node:26.15.1-alpine AS frontend
 
 WORKDIR /app
 COPY --from=builder /app/deps/phoenix /app/deps/phoenix
